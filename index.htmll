@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dennis Nyumu — Medical Engineering, Technology, Digital Innovation and Entrepreneurship.">
+<title>Dennis Nyumu | Portfolio</title>
+<style>
+:root{--bg:#0b1120;--card:#131e32;--blue:#38bdf8;--gold:#eabf68;--text:#edf3fc;--muted:#a8b5c9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.container{width:min(1080px,90%);margin:auto}
+nav{padding:20px 0;border-bottom:1px solid #26334a}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:23px;font-weight:800;color:var(--blue)}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
+.links a:hover{color:var(--gold)}
+.hero{padding:95px 0 80px}
+.tag{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.08;margin:18px 0}
+h1 span{color:var(--blue)}
+.hero p{max-width:690px;color:var(--muted);font-size:18px}
+.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:12px 22px;border-radius:7px;font-weight:bold;background:var(--blue);color:#07111f}
+.btn.outline{background:transparent;color:var(--text);border:1px solid #53627b}
+section{padding:65px 0}
+.section-title{font-size:30px;margin-bottom:25px}
+.section-title span{color:var(--blue)}
+.about{color:var(--muted);max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);padding:23px;border:1px solid #25344d;border-radius:12px}
+.card h3{color:var(--blue);margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.skills{display:flex;gap:10px;flex-wrap:wrap}
+.skill{padding:9px 15px;background:var(--card);border:1px solid #34435c;border-radius:30px;font-size:14px}
+.contact{background:var(--card);border-radius:14px;padding:30px}
+.contact p{color:var(--muted);margin:10px 0}
+.contact a{color:var(--blue)}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid #26334a;font-size:13px}
+@media(max-width:600px){.nav{align-items:flex-start;flex-direction:column}.links{gap:13px}.hero{padding:65px 0}}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav">
+<a class="logo" href="#">DN.</a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<header class="hero container">
+<div class="tag">Medical Engineering • Technology • Innovation</div>
+<h1>Hello, I'm<br><span>Dennis Nyumu.</span></h1>
+<p>A Medical Engineering student and technology enthusiast exploring practical engineering solutions, digital innovation, networking and entrepreneurship.</p>
+<div class="buttons">
+<a class="btn" href="#projects">Explore My Work</a>
+<a class="btn outline" href="mailto:dennisnyumu14@gmail.com">Contact Me</a>
+</div>
+</header>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">About <span>Me</span></h2>
+<p class="about">I am currently pursuing a Bachelor of Technology in Medical Engineering at Kirinyaga University. My interests bring together healthcare technology, engineering, digital platforms and information technology. I enjoy exploring how technology can solve practical problems, improve access to opportunities and support sustainable business ideas. I am open to collaborations, internships and opportunities to grow through meaningful projects.</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Skills & <span>Interests</span></h2>
+<div class="skills">
+<span class="skill">Medical Engineering</span>
+<span class="skill">ESP32 & Embedded Systems</span>
+<span class="skill">Base44 Development</span>
+<span class="skill">Computer Networking</span>
+<span class="skill">Graphic Design</span>
+<span class="skill">Digital Innovation</span>
+<span class="skill">Entrepreneurship</span>
+<span class="skill">Technology Research</span>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Projects & <span>Initiatives</span></h2>
+<div class="grid">
+<article class="card">
+<h3>Laikipia Youth Digital Hub</h3>
+<p>A digital platform developed using Base44 to connect young people with jobs, opportunities, training, business ideas and employers in Laikipia County.</p>
+<p style="margin-top:15px"><a href="https://laikipiayouthdigitalhub.base44.app/" target="_blank" rel="noopener">Visit platform ↗</a></p>
+</article>
+<article class="card">
+<h3>Medical Refrigerator Temperature Monitoring</h3>
+<p>An academic medical engineering project in development, exploring ESP32-based temperature monitoring, sensor readings, LCD display and local alarm alerts for medical storage applications.</p>
+</article>
+<article class="card">
+<h3>NextHustle Networks</h3>
+<p>A technology and entrepreneurship initiative focused on prepaid wireless internet connectivity for residential and business users.</p>
+</article>
+<article class="card">
+<h3>Nexthustle Creatives</h3>
+<p>Creative and digital design work involving branding, promotional graphics and visual communication for projects and initiatives.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="opportunities">
+<div class="container">
+<h2 class="section-title">Let's <span>Collaborate</span></h2>
+<div class="card">
+<p>I welcome opportunities in medical engineering, technology, digital innovation, remote digital work, internships and entrepreneurship. I am interested in learning, contributing and building solutions with others.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2 class="section-title">Get in <span>Touch</span></h2>
+<div class="contact">
+<h3>Dennis Nyumu</h3>
+<p>Email: <a href="mailto:dennisnyumu14@gmail.com">dennisnyumu14@gmail.com</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/dennis-nyumu-a21907278/" target="_blank" rel="noopener">Connect with me on LinkedIn ↗</a></p>
+<p>GitHub: <a href="https://github.com/dennisnyumu14" target="_blank" rel="noopener">github.com/dennisnyumu14 ↗</a></p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© <span id="year"></span> Dennis Nyumu. Built with curiosity and a passion for innovation.</p>
+</footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
